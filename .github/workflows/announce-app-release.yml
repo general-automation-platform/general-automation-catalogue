@@ -26,4 +26,9 @@ jobs:
           URL: ${{ github.event.release.html_url }}
         run: |
           jq -r '.release.body // ""' "$GITHUB_EVENT_PATH" > release-notes.md
+          # package-release.sh's marker: the notes are still raw commit subjects, never for users.
+          if grep -q '<!-- raw commit subjects' release-notes.md; then
+            echo "::error::$TITLE still has raw commit subjects as its notes; rewrite them as user-facing lines, then re-run this job."
+            exit 1
+          fi
           bash notify-discord-app.sh "$TITLE" "$URL" release-notes.md
