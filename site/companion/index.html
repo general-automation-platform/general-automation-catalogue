@@ -52,7 +52,7 @@
     <ul class="facts">
       <li class="fact">No card needed</li>
       <li class="fact">Android app and web dashboard</li>
-      <li class="fact">iOS in development</li>
+      <li class="fact">iPhone app pending App Store review</li>
     </ul>
     <ul class="c-sub" aria-label="GAP Companion pages"><li><a href="./" aria-current="page">Overview</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="support.html">Support</a></li></ul>
   </div>
@@ -64,13 +64,13 @@
 <section class="page" id="what" aria-labelledby="what-title">
   <hgroup>
     <p class="eyebrow">What it does</p>
-    <h2 id="what-title">Your whole lab, from a couch</h2>
+    <h2 id="what-title">What you can see and do from your phone</h2>
   </hgroup>
   <p class="lede">GAP runs your JavaScript automation on each phone, tablet or emulator. GAP Companion is the paid layer on top: a secure cloud service plus an app and dashboard that connect to every GAP device you own.</p>
   <ul class="grid three">
     <li class="card"><h3><span class="disc"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#devices"/></svg></span>Live device status</h3><p>Which devices are online, what each script is doing right now, and how long it has been running.</p></li>
     <li class="card"><h3><span class="disc"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#rounds"/></svg></span>Results and history</h3><p>Totals, per-run results and a recent-events timeline for each device, so you can see what changed and when.</p></li>
-    <li class="card"><h3><span class="disc"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#flag"/></svg></span>Alerts that matter</h3><p>Push notifications when a run finishes, fails or needs a decision. Choose which kinds you want.</p></li>
+    <li class="card"><h3><span class="disc"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#flag"/></svg></span>Push alerts</h3><p>Push notifications when a run finishes, fails or needs a decision. Choose which kinds you want.</p></li>
     <li class="card"><h3><span class="disc"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#pause"/></svg></span>Remote controls</h3><p>Start, pause, resume or stop a run, or stop after the current round, on one device or many at once.</p></li>
     <li class="card"><h3><span class="disc"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#sliders"/></svg></span>Settings and presets</h3><p>Edit a script's settings from your phone, save them as presets and apply them to many devices at once.</p></li>
     <li class="card"><h3><span class="disc"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#search"/></svg></span>Screenshots on request</h3><p>Ask a device for what its screen shows right now. Screenshots are deleted after seven days.</p></li>
@@ -80,11 +80,11 @@
 <section class="page band" id="how" aria-labelledby="how-title">
   <hgroup>
     <p class="eyebrow">How it works</p>
-    <h2 id="how-title">Three steps, no servers of your own</h2>
+    <h2 id="how-title">Set it up in three steps</h2>
   </hgroup>
   <ul class="grid three">
     <li class="card"><h3><span class="disc"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#download"/></svg></span>Run scripts with GAP</h3><p>Install GAP, the free Android automation app, on your devices: the <a href="../#guide">starter tool</a> puts it on each one. Run your scripts as usual.</p></li>
-    <li class="card"><h3><span class="disc"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#qr"/></svg></span>Link your devices</h3><p>Sign in to GAP Companion. In GAP, open <b>Settings → GAP Companion → Link to GAP Companion</b> and scan the code it shows. Once per device.</p></li>
+    <li class="card"><h3><span class="disc"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#qr"/></svg></span>Link your devices</h3><p>Sign in to GAP Companion. In GAP, open <b>Settings → GAP Companion → Link to GAP Companion</b> and scan the code it shows. You do this once per device.</p></li>
     <li class="card"><h3><span class="disc"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#account"/></svg></span>Watch and steer</h3><p>Open the Android app or the web dashboard to see every device, review results, get alerts and send commands.</p></li>
   </ul>
 </section>
@@ -103,7 +103,7 @@
     <li class="card"><h3>Release checks</h3><p>Run the same walkthrough on every build and catch layout shifts, clipped text and colour changes before users do.</p></li>
     <li class="card"><h3>Device and OS coverage</h3><p>Compare how one screen renders across screen sizes, densities and Android versions in your own device lab.</p></li>
     <li class="card"><h3>Overnight runs</h3><p>Start a long suite in the evening. In the morning, a passed or flagged status is waiting on your phone.</p></li>
-    <li class="card"><h3>Other repetitive tasks</h3><p>Smoke tests, stress tests and routine device chores. Anything a GAP script can do, Companion can watch.</p></li>
+    <li class="card"><h3>Other repetitive tasks</h3><p>Smoke tests, stress tests and routine device chores. Companion can watch anything a GAP script does.</p></li>
   </ul>
 </section>
 
@@ -142,11 +142,11 @@
       <p class="c-caption">The phone app, in six real frames. Hover to pause.</p>
     </div>
     <div>
-      <p class="lede" style="margin:0">A surprise permission dialog, a promo banner, a screen nobody planned for. Instead of failing the whole run, a script that supports it can pause and ask you what to do.</p>
+      <p class="lede" style="margin:0">Sometimes a run meets a screen nobody planned for, such as a surprise permission dialog or a promo banner. Instead of failing the whole run, a script that supports it can pause and ask you what to do.</p>
       <ol class="c-steps">
         <li><b>The script pauses and you get an alert</b><span>Only on screens it does not recognise, so a run is not lost to one surprise.</span></li>
         <li><b>You see what the device sees</b><span>A fresh screenshot opens in the app. Mark one tap or one drag where it should go.</span></li>
-        <li><b>Press play, check, repeat</b><span>The device makes your tap itself and sends a new screenshot, so you can confirm it worked or try again.</span></li>
+        <li><b>Press play and check the result</b><span>The device makes your tap itself and sends a new screenshot, so you can confirm it worked or try again.</span></li>
         <li><b>Continue hands control back</b><span>The script resumes from where it paused. If nobody answers within ten minutes, it falls back to its normal handling.</span></li>
       </ol>
     </div>
@@ -158,9 +158,9 @@
   <div class="c-faq">
     <details><summary>Do I need GAP too?</summary><p>Yes. GAP is the free Android app that runs your scripts. GAP Companion connects to it and does not automate anything on its own. <a href="../#guide">Set up GAP</a>.</p></details>
     <details><summary>What can see my data?</summary><p>Your devices report status, events and totals to your own account. We do not sell data, show ads or use analytics trackers. Read the <a href="privacy.html">Privacy Policy</a>.</p></details>
-    <details><summary>Which platforms are supported?</summary><p>An Android app and a web dashboard that works in current browsers on desktop and phone. The iOS app is in development.</p></details>
+    <details><summary>Which platforms are supported?</summary><p>An Android app and a web dashboard that works in current browsers on desktop and phone. The iPhone app is pending App Store review.</p></details>
     <details><summary>Which scripts get Companion features?</summary><p>Every linked device shows its status, alerts and controls. Features inside a script, such as asking you for directions, reach signed scripts only, and signing for your own scripts is still to come.</p></details>
-    <details><summary>Can I cancel any time?</summary><p>Yes. Cancel in the app or the billing portal and you keep access until the period you paid for ends. See the <a href="refunds.html">Refund and Cancellation Policy</a>.</p></details>
+    <details><summary>Can I cancel any time?</summary><p>Yes. Open <em>Account</em> in the Android app or on the web dashboard, choose <em>Manage billing</em> and cancel there. You keep access until the period you paid for ends. See the <a href="refunds.html">Refund and Cancellation Policy</a>.</p></details>
     <details><summary>How do I reach you?</summary><p>Email <a href="mailto:gap.app.team@gmail.com">gap.app.team@gmail.com</a> or visit <a href="support.html">Support</a>.</p></details>
   </div>
 </section>
@@ -168,7 +168,7 @@
 <section class="page cta" aria-labelledby="cta-title">
   <div>
     <h2 id="cta-title">Try GAP Companion free for 7 days</h2>
-    <p>No card needed. Then $10 a month or $100 a year, cancel any time.</p>
+    <p>You don't need a card. After the trial it's $10 a month or $100 a year, and you can cancel any time.</p>
   </div>
   <div class="right">
     <a class="btn primary lg" href="https://companion.gapapp.app/">Start free trial</a>
