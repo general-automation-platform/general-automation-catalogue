@@ -59,7 +59,7 @@
 .c-steps span { color: var(--ink-muted); }
 
 /* ---------- Plans ---------------------------------------------------------- */
-.c-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--space-5); max-width: 760px; margin-top: 28px; }
+.c-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--space-5); max-width: 1100px; margin-top: 28px; }
 .c-plan { display: flex; flex-direction: column; }
 .c-plan.hot { box-shadow: inset 0 0 0 2px var(--tap), var(--shadow-card); }
 .c-price { font: 800 44px/1 var(--font-display); letter-spacing: -.02em; margin: 6px 0 2px; }
