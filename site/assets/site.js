@@ -27,4 +27,20 @@
       }, function () {});
     } catch (err) {}
   });
+
+  // Offers end on their own: anything with data-ends hides once that time has passed.
+  document.querySelectorAll('[data-ends]').forEach(function (el) {
+    if (Date.now() >= Date.parse(el.getAttribute('data-ends'))) el.hidden = true;
+  });
+  // A Copy button for a short code written beside it.
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-copy-text]');
+    if (!b) return;
+    try {
+      navigator.clipboard.writeText(b.getAttribute('data-copy-text')).then(function () {
+        b.textContent = 'Copied';
+        setTimeout(function () { b.textContent = 'Copy'; }, 1400);
+      }, function () {});
+    } catch (err) {}
+  });
 })();
